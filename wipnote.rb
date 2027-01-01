@@ -5,13 +5,13 @@
 class Wipnote < Formula
   desc "Local-first observability and coordination platform for AI-assisted development"
   homepage "https://github.com/shakestzd/wipnote"
-  version "0.107.0"
+  version "0.108.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/shakestzd/wipnote/releases/download/v0.107.0/wipnote_0.107.0_darwin_amd64.tar.gz"
-      sha256 "f36a744729047912da96d86e050dd92d48adaa406af7d1edbd14e0138a135324"
+      url "https://github.com/shakestzd/wipnote/releases/download/v0.108.0/wipnote_0.108.0_darwin_amd64.tar.gz"
+      sha256 "8c9a62fdea13d0e2e58617ca2921094b9ac2e2da05d25a6f5013d00da69f2f7d"
 
       define_method(:install) do
         bin.install "wipnote"
@@ -23,8 +23,8 @@ class Wipnote < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/shakestzd/wipnote/releases/download/v0.107.0/wipnote_0.107.0_darwin_arm64.tar.gz"
-      sha256 "d089439a1a95a5ff1845431f8a30879f6e7d482833367f7e0cfc4e1eaca58d09"
+      url "https://github.com/shakestzd/wipnote/releases/download/v0.108.0/wipnote_0.108.0_darwin_arm64.tar.gz"
+      sha256 "72e45295ad4c28ebd153e9a2beb78ef316cfcb24215cb852dc22e1690f8b1001"
 
       define_method(:install) do
         bin.install "wipnote"
@@ -39,8 +39,8 @@ class Wipnote < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/shakestzd/wipnote/releases/download/v0.107.0/wipnote_0.107.0_linux_amd64.tar.gz"
-      sha256 "0152fcea133963713c668f15b63822c0c23b9caa5ec925817c4ddefc3d2af277"
+      url "https://github.com/shakestzd/wipnote/releases/download/v0.108.0/wipnote_0.108.0_linux_amd64.tar.gz"
+      sha256 "05fbc80cf61f4c2a4eea098e43959e492810b7a63567279643ae0adeff4fe54e"
       define_method(:install) do
         bin.install "wipnote"
         bin.install_symlink "wipnote" => "wn"
@@ -51,8 +51,8 @@ class Wipnote < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/shakestzd/wipnote/releases/download/v0.107.0/wipnote_0.107.0_linux_arm64.tar.gz"
-      sha256 "42996985e61b1f1ce99612fb7a38605d80d1e27e6de6e4cbd5ec0249f1f6afec"
+      url "https://github.com/shakestzd/wipnote/releases/download/v0.108.0/wipnote_0.108.0_linux_arm64.tar.gz"
+      sha256 "00ddcf4c54fbd4eaf97cc84c3ec527600113cf64fa5f46b2db403567a0e2aba4"
       define_method(:install) do
         bin.install "wipnote"
         bin.install_symlink "wipnote" => "wn"
